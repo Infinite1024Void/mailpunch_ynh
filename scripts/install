@@ -27,6 +27,18 @@ source /usr/share/yunohost/helpers
 ### or 'example__2', '__3'... for multi-instance installs)
 
 #=================================================
+# MAKE SURE GHOST IS INSTALLED
+#=================================================
+
+ynh_script_progression "Making sure Ghost is installed..."
+
+ynh_hide_warnings yunohost app info ghost
+
+if [ $? = 1 ]; then
+    ynh_die "Ghost is not installed! You must install it before installing this app."
+fi
+
+#=================================================
 # INITIALIZE AND STORE SETTINGS
 #=================================================
 

@@ -31,12 +31,7 @@ source /usr/share/yunohost/helpers
 #=================================================
 
 ynh_script_progression "Making sure Ghost is installed..."
-
-ynh_hide_warnings yunohost app info ghost
-
-if [ $? = 1 ]; then
-    ynh_die "Ghost is not installed! You must install it before installing this app."
-fi
+make_sure_ghost_is_installed
 
 #=================================================
 # INITIALIZE AND STORE SETTINGS

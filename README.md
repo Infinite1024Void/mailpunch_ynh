@@ -5,7 +5,7 @@ If you don't have YunoHost, please consult [the guide](https://doc.yunohost.org/
 
 ## Overview
 
-Mailpunch is a proxy for Ghost to any custom SMTP server. When you install this app, it will be, by default, using your custom SMTP server.
+Mailpunch is a proxy for Ghost to any custom SMTP server. When you install this app, it will be, by default, using YunoHost's SMTP server.
 
 ### Features
 

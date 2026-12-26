@@ -41,6 +41,12 @@ make_sure_ghost_is_installed
 
 ynh_script_progression "Setting up settings..."
 
+# make sure that the transport is set to SMTP (TODO: support more providers in the future)
+
+if [ ! "$(getGhostConfig | jq -r .mail.transport)" = "SMTP" ]; then
+    ynh_die "At the moment, only the SMTP transport is supported! If you just installed Ghost, this should not be a problem."
+fi
+
 # grab the password from Ghost's config file and set the correct variables
 ynh_app_setting_set --key=host --value=$(getGhostConfig | jq -r .mail.options.host)
 ynh_app_setting_set --key=port --value=$(getGhostConfig | jq -r .mail.options.port)

@@ -6,8 +6,7 @@
 # IMPORT GENERIC HELPERS
 #=================================================
 
-source _common.sh
-source /usr/share/yunohost/helpers
+source _common.sh # /usr/share/yunohost/helpers is automatically sourced in _common.sh
 
 ### Install parameters are automatically saved as settings
 ###

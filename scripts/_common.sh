@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Import YunoHost helpers (for make_sure_ghost_is_installed)
+source /usr/share/yunohost/helpers
+
 #=================================================
 # COMMON VARIABLES AND CUSTOM HELPERS
 #=================================================

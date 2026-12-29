@@ -14,3 +14,5 @@ spelling_language = en-US
 # https://www.markdownguide.org/basic-syntax/#line-breaks
 trim_trailing_whitespace = true
 
+[**_fr.md]
+spelling_language = fr
